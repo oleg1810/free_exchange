@@ -1,0 +1,100 @@
+2026-12-12 23:41:45.713+02:00 HomeAssistant NetworkManager[423]: <info>  [1797111705.7127] device (veth1cef974): carrier: link connected
+2026-12-12 23:41:45.714+02:00 HomeAssistant dockerd[521]: time="2026-12-12T23:41:45.714938495+02:00" level=info msg="sbJoin: gwep4 ''->'7a6bcb5cd097', gwep6 ''->'7a6bcb5cd097'" eid=7a6bcb5cd097 ep=app_cebe7a76_hassio_google_drive_backup net=hassio nid=a1668be73425
+2026-12-12 23:41:45.983+02:00 HomeAssistant containerd[486]: time="2026-12-12T23:41:45.983590182+02:00" level=info msg="connecting to shim d6d547f9b6958a2e98f53b294eefc4d3d54924cd27aeff71a42261461d3a08fe" address="unix:///run/containerd/s/ca33405f7b9c8fec6f30fabed4c25c0e1e61da982339d5eaa5d85c290ad58bb1" namespace=moby protocol=ttrpc version=3
+2026-12-12 23:41:46.015+02:00 HomeAssistant systemd[1]: Started libcontainer container d6d547f9b6958a2e98f53b294eefc4d3d54924cd27aeff71a42261461d3a08fe.
+2026-12-12 23:41:46.037+02:00 HomeAssistant kernel: hassio: port 12(veth42937ed) entered blocking state
+2026-12-12 23:41:46.037+02:00 HomeAssistant kernel: hassio: port 12(veth42937ed) entered disabled state
+2026-12-12 23:41:46.037+02:00 HomeAssistant kernel: veth42937ed: entered allmulticast mode
+2026-12-12 23:41:46.037+02:00 HomeAssistant kernel: veth42937ed: entered promiscuous mode
+2026-12-12 23:41:46.038+02:00 HomeAssistant NetworkManager[423]: <info>  [1797111706.0380] manager: (veth42937ed): new Veth device (/org/freedesktop/NetworkManager/Devices/17)
+2026-12-12 23:41:46.060+02:00 HomeAssistant kernel: eth0: renamed from veth0b8eebd
+2026-12-12 23:41:46.060+02:00 HomeAssistant kernel: hassio: port 12(veth42937ed) entered blocking state
+2026-12-12 23:41:46.060+02:00 HomeAssistant kernel: hassio: port 12(veth42937ed) entered forwarding state
+2026-12-12 23:41:46.061+02:00 HomeAssistant dockerd[521]: time="2026-12-12T23:41:46.061575682+02:00" level=info msg="Skipping check for route to send NA, EMSGSIZE" eid=e5ed8d8c8d92 ep=app_a0d7b954_sqlite-web net=hassio nid=a1668be73425
+2026-12-12 23:41:46.062+02:00 HomeAssistant NetworkManager[423]: <info>  [1797111706.0619] device (veth42937ed): carrier: link connected
+2026-12-12 23:41:46.063+02:00 HomeAssistant dockerd[521]: time="2026-12-12T23:41:46.063627111+02:00" level=info msg="sbJoin: gwep4 ''->'e5ed8d8c8d92', gwep6 ''->'e5ed8d8c8d92'" eid=e5ed8d8c8d92 ep=app_a0d7b954_sqlite-web net=hassio nid=a1668be73425
+2026-12-12 23:42:00.652+02:00 HomeAssistant systemd[1]: Starting Hostname Service...
+2026-12-12 23:42:00.675+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-12 23:42:00.689+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-12 23:42:00.719+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-12 23:42:00.735+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-12 23:42:00.903+02:00 HomeAssistant systemd[1]: Started Hostname Service.
+2026-12-12 23:42:00.914+02:00 HomeAssistant systemd[1]: Starting Time & Date Service...
+2026-12-12 23:42:00.936+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-12 23:42:00.952+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-12 23:42:01.111+02:00 HomeAssistant systemd[1]: Started Time & Date Service.
+2026-12-12 23:42:30.939+02:00 HomeAssistant systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-12 23:42:31.148+02:00 HomeAssistant systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-12 23:55:42.902+02:00 HomeAssistant systemd[1]: Starting Cleanup of Temporary Directories...
+2026-12-12 23:55:42.943+02:00 HomeAssistant systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+2026-12-12 23:55:42.943+02:00 HomeAssistant systemd[1]: Finished Cleanup of Temporary Directories.
+2026-12-12 23:55:42.947+02:00 HomeAssistant systemd[1]: run-credentials-systemd\x2dtmpfiles\x2dclean.service.mount: Deactivated successfully.
+2026-12-13 00:14:01.807+02:00 HomeAssistant NetworkManager[423]: <info>  [1797113641.8078] dhcp6 (eno1): activation: beginning transaction (timeout in 45 seconds)
+2026-12-13 01:48:40.661+02:00 HomeAssistant systemd[1]: Starting Hostname Service...
+2026-12-13 01:48:40.686+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 01:48:40.700+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 01:48:40.730+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 01:48:40.747+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 01:48:40.888+02:00 HomeAssistant systemd[1]: Started Hostname Service.
+2026-12-13 01:48:40.897+02:00 HomeAssistant systemd[1]: Starting Time & Date Service...
+2026-12-13 01:48:40.912+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 01:48:40.926+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 01:48:41.082+02:00 HomeAssistant systemd[1]: Started Time & Date Service.
+2026-12-13 01:49:10.923+02:00 HomeAssistant systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-13 01:49:11.111+02:00 HomeAssistant systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-13 03:55:21.150+02:00 HomeAssistant systemd[1]: Starting Hostname Service...
+2026-12-13 03:55:21.182+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 03:55:21.198+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 03:55:21.226+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 03:55:21.241+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 03:55:21.382+02:00 HomeAssistant systemd[1]: Started Hostname Service.
+2026-12-13 03:55:21.392+02:00 HomeAssistant systemd[1]: Starting Time & Date Service...
+2026-12-13 03:55:21.409+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 03:55:21.425+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 03:55:21.577+02:00 HomeAssistant systemd[1]: Started Time & Date Service.
+2026-12-13 03:55:51.418+02:00 HomeAssistant systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-13 03:55:51.601+02:00 HomeAssistant systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-13 06:02:01.645+02:00 HomeAssistant systemd[1]: Starting Hostname Service...
+2026-12-13 06:02:01.664+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 06:02:01.681+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 06:02:01.703+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 06:02:01.718+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 06:02:01.865+02:00 HomeAssistant systemd[1]: Started Hostname Service.
+2026-12-13 06:02:01.874+02:00 HomeAssistant systemd[1]: Starting Time & Date Service...
+2026-12-13 06:02:01.891+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 06:02:01.906+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 06:02:02.059+02:00 HomeAssistant systemd[1]: Started Time & Date Service.
+2026-12-13 06:02:31.901+02:00 HomeAssistant systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-13 06:02:32.096+02:00 HomeAssistant systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-13 08:08:42.130+02:00 HomeAssistant systemd[1]: Starting Hostname Service...
+2026-12-13 08:08:42.164+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 08:08:42.181+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 08:08:42.217+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 08:08:42.232+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 08:08:42.369+02:00 HomeAssistant systemd[1]: Started Hostname Service.
+2026-12-13 08:08:42.381+02:00 HomeAssistant systemd[1]: Starting Time & Date Service...
+2026-12-13 08:08:42.403+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 08:08:42.419+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 08:08:42.572+02:00 HomeAssistant systemd[1]: Started Time & Date Service.
+2026-12-13 08:09:12.391+02:00 HomeAssistant systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-13 08:09:12.609+02:00 HomeAssistant systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-13 09:14:30.730+02:00 HomeAssistant systemd[1]: Started Journal Gateway Service.
+2026-12-13 09:14:30.734+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 09:14:30.746+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 09:14:30.760+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 09:14:30.770+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 09:14:30.787+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 09:14:30.804+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 09:14:30.820+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 10:15:22.640+02:00 HomeAssistant systemd[1]: Starting Hostname Service...
+2026-12-13 10:15:22.668+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 10:15:22.684+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 10:15:22.715+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 10:15:22.731+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 10:15:22.868+02:00 HomeAssistant systemd[1]: Started Hostname Service.
+2026-12-13 10:15:22.879+02:00 HomeAssistant systemd[1]: Starting Time & Date Service...
+2026-12-13 10:15:22.898+02:00 HomeAssistant systemd-timesyncd[507]: Network configuration changed, trying to establish connection.
+2026-12-13 10:15:22.914+02:00 HomeAssistant systemd-timesyncd[507]: Contacted time server 162.159.200.1:123 (time.cloudflare.com).
+2026-12-13 10:15:23.066+02:00 HomeAssistant systemd[1]: Started Time & Date Service.
+2026-12-13 10:15:52.905+02:00 HomeAssistant systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-13 10:15:53.103+02:00 HomeAssistant systemd[1]: systemd-timedated.service: Deactivated successfully.
