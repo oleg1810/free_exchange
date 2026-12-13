@@ -1,0 +1,26 @@
+/package/admin/s6-overlay/libexec/preinit: info: container permissions: uid=0 (root), euid=0, gid=0 (root), egid=0
+/package/admin/s6-overlay/libexec/preinit: info: /run permissions: uid=0 (root), gid=0 (root), perms=oxorgxgruxuwur
+s6-rc-compile: warning: source /etc/s6-overlay/s6-rc.d is empty
+s6-rc: info: service s6rc-oneshot-runner: starting
+s6-rc: info: service fix-attrs: starting
+s6-rc: info: service s6rc-oneshot-runner successfully started
+s6-rc: info: service legacy-cont-init: starting
+s6-rc: info: service fix-attrs successfully started
+s6-rc: info: service legacy-services: starting
+s6-rc: info: service legacy-cont-init successfully started
+services-up: info: copying legacy longrun home-assistant (no readiness notification)
+s6-rc: info: service legacy-services successfully started
+2026-12-12 23:41:32.859+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration svitlo_yeah which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.861+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration localtuya which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.861+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration hass_stokercloud which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.862+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration nbelocalconnect which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.863+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration sonoff which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.864+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration pyscript which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.865+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration yi_hack which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.866+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration xiaomi_miot which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:32.867+02:00 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration average which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-12 23:41:33.392+02:00 WARNING (Recorder) [homeassistant.components.recorder.util] The system could not validate that the sqlite3 database at /config/home-assistant_v2.db was shutdown cleanly
+2026-12-12 23:41:33.415+02:00 WARNING (Recorder) [homeassistant.components.recorder.util] Ended unfinished session (id=342 from 2026-12-12 20:46:54.925545)
+2026-12-12 23:41:38.034+02:00 WARNING (MainThread) [homeassistant.helpers.frame] Detected that custom integration 'sonoff' sets `DeviceInfo['hw_version']`; set the attribute instead, which is deprecated as device infos are dataclasses at custom_components/sonoff/core/entity.py, line 101: self._attr_device_info["hw_version"] = str(hw_version). This will stop working in Home Assistant 2027.12.0, please create a bug report at https://github.com/AlexxIT/SonoffLAN/issues
+2026-12-12 23:41:38.036+02:00 WARNING (MainThread) [homeassistant.helpers.frame] Detected that custom integration 'sonoff' sets `DeviceInfo['connections']`; set the attribute instead, which is deprecated as device infos are dataclasses at custom_components/sonoff/core/entity.py, line 104: self._attr_device_info["connections"] = {(CONNECTION_NETWORK_MAC, mac)}. This will stop working in Home Assistant 2027.12.0, please create a bug report at https://github.com/AlexxIT/SonoffLAN/issues
+2026-12-12 23:41:43.008+02:00 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities number.openthermwt32_indoor_temp are missing or not currently available
